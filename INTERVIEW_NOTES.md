@@ -17,10 +17,10 @@ Auto-compiled from every day's notes. **0** questions across **0** days.
 | [Day-08](Day-08/README.md) | Strings & String Methods | — | — |
 | [Day-09](Day-09/README.md) | Array Methods | — | — |
 | [Day-10](Day-10/README.md) | Advanced Array Operations | — | — |
-| [Day-11](Day-11/README.md) | Callbacks & Higher-Order Functions | — | — |
-| [Day-12](Day-12/README.md) | Arrow Functions & Task Manager | — | — |
-| [Day-13](Day-13/README.md) | — | — | — |
-| [Day-14](Day-14/README.md) | — | — | — |
+| [Day-11](Day-11/README.md) | Modern JavaScript Concepts | — | — |
+| [Day-12](Day-12/README.md) | Advanced Functions in JavaScript | — | — |
+| [Day-13](Day-13/README.md) | Scope, Hoisting & Closures | — | — |
+| [Day-14](Day-14/README.md) | JavaScript this, call(), apply() & bind() | — | — |
 | [Day-15](Day-15/README.md) | JavaScript Prototypes and Prototypal Inheritance | — | — |
 
 ---

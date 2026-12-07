@@ -20,10 +20,10 @@ My journey of learning JavaScript through daily practice. Every day has its own 
 | Day 08 | Strings & String Methods | ✅ | [Day-08](./Day-08) |
 | Day 09 | Array Methods | ✅ | [Day-09](./Day-09) |
 | Day 10 | Advanced Array Operations | ✅ | [Day-10](./Day-10) |
-| Day 11 | Callbacks & Higher-Order Functions | ⏳ | [Day-11](./Day-11) |
-| Day 12 | Arrow Functions & Task Manager | ⏳ | [Day-12](./Day-12) |
-| Day 13 | Topic 13 | ⏳ | [Day-13](./Day-13) |
-| Day 14 | Topic 14 | ⏳ | [Day-14](./Day-14) |
+| Day 11 | Modern JavaScript Concepts | ✅ | [Day-11](./Day-11) |
+| Day 12 | Advanced Functions in JavaScript | ✅ | [Day-12](./Day-12) |
+| Day 13 | Scope, Hoisting & Closures | ✅ | [Day-13](./Day-13) |
+| Day 14 | JavaScript this, call(), apply() & bind() | ✅ | [Day-14](./Day-14) |
 | Day 15 | JavaScript Prototypes and Prototypal Inheritance | ✅ | [Day-15](./Day-15) |
 
 <!-- PROGRESS:END -->
