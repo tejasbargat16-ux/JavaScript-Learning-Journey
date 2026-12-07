@@ -19,4 +19,4 @@ function solve() {
 
 // Tests
 // assert.deepStrictEqual(solve(), expected);
-console.log('✅ {{TITLE}} passed');
+console.log(' {{TITLE}} passed');

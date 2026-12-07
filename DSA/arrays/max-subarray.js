@@ -26,4 +26,4 @@ assert.strictEqual(maxSubArray([-2, 1, -3, 4, -1, 2, 1, -5, 4]), 6);
 assert.strictEqual(maxSubArray([1]), 1);
 assert.strictEqual(maxSubArray([-3, -1, -2]), -1);
 assert.strictEqual(maxSubArray([5, 4, -1, 7, 8]), 23);
-console.log('✅ Maximum Subarray passed');
+console.log(' Maximum Subarray passed');

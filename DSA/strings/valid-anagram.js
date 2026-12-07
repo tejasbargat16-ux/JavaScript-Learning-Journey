@@ -27,4 +27,4 @@ assert.strictEqual(isAnagram('anagram', 'nagaram'), true);
 assert.strictEqual(isAnagram('rat', 'car'), false);
 assert.strictEqual(isAnagram('', ''), true);
 assert.strictEqual(isAnagram('a', 'ab'), false);
-console.log('✅ Valid Anagram passed');
+console.log('Valid Anagram passed');
