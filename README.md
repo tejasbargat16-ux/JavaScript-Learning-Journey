@@ -25,6 +25,7 @@ My journey of learning JavaScript through daily practice. Every day has its own 
 | Day 13 | Scope, Hoisting & Closures | ✅ | [Day-13](./Day-13) |
 | Day 14 | JavaScript this, call(), apply() & bind() | ✅ | [Day-14](./Day-14) |
 | Day 15 | JavaScript Prototypes and Prototypal Inheritance | ✅ | [Day-15](./Day-15) |
+| Day 16 | ES6 Classes (class, extends, super) | ✅ | [Day-16](./Day-16) |
 
 <!-- PROGRESS:END -->
 

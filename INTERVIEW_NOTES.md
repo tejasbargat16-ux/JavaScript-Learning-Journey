@@ -22,6 +22,7 @@ Auto-compiled from every day's notes. **0** questions across **0** days.
 | [Day-13](Day-13/README.md) | Scope, Hoisting & Closures | — | — |
 | [Day-14](Day-14/README.md) | JavaScript this, call(), apply() & bind() | — | — |
 | [Day-15](Day-15/README.md) | JavaScript Prototypes and Prototypal Inheritance | — | — |
+| [Day-16](Day-16/README.md) | ES6 Classes (class, extends, super) | — | — |
 
 ---
 
